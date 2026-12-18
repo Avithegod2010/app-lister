@@ -6,11 +6,7 @@
 
 <p><strong>Find, inspect and export the apps installed on your Android phone.</strong></p>
 
-<h3><a href="https://avithegod2010.github.io/app-lister/">🌐 Visit the project website ↗</a></h3>
-
-<a href="https://avithegod2010.github.io/app-lister/"><img src="website-preview.jpg" width="820" alt="Preview of the App Lister website with its oversized title, cream paper and green typography" /></a>
-
-<p><strong><a href="https://github.com/Avithegod2010/app-lister/releases/download/v1.2.0/app-lister-v1.2.0.apk">⬇️ Download APK v1.2.0</a></strong> · <a href="#screenshots">App screenshots</a> · <a href="https://github.com/Avithegod2010/app-lister/releases/tag/v1.2.0">Release notes</a></p>
+<p><strong><a href="https://github.com/Avithegod2010/app-lister/releases/download/v1.2.0/app-lister-v1.2.0.apk">Download the Android APK (v1.2.0)</a></strong> · <a href="https://github.com/Avithegod2010/app-lister/releases/latest">Latest release notes</a> · <a href="#privacy-and-permissions">Permissions</a></p>
 
 <sub>Android 7.0 or newer · Includes user and system apps · Works offline</sub>
 
@@ -24,6 +20,15 @@
 </p>
 
 <p align="center"><sub>Installed apps · App details</sub></p>
+
+<details>
+<summary>Preview the project website</summary>
+
+<a href="https://avithegod2010.github.io/app-lister/"><img src="website-preview.jpg" width="820" alt="App Lister’s cream-and-green editorial website" /></a>
+
+[Visit the website](https://avithegod2010.github.io/app-lister/)
+
+</details>
 
 <a name="-features"></a>
 
@@ -95,4 +100,4 @@ The project uses Expo SDK 54, React Native and a [Kotlin module](modules/install
 
 ## Project links
 
-[Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Report an issue](https://github.com/Avithegod2010/app-lister/issues) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
